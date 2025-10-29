@@ -1,0 +1,10 @@
+2025-10-27 21:48:59 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\raju\4pm corejava150\Opencart121\master.xml"
+2025-10-27 21:48:59 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\raju\4pm corejava150\Opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+2025-10-27 21:51:37 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\raju\4pm corejava150\Opencart121\master.xml"
+2025-10-27 21:51:37 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\raju\4pm corejava150\Opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+2025-10-27 21:51:44 INFO  TC001_AccountRegistrationTest:28 - ***started the execution***
+2025-10-27 21:51:53 INFO  TC002_LoginText:17 - starting test case of 2nd apploiction
+2025-10-27 22:46:52 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\raju\4pm corejava150\Opencart121\master.xml"
+2025-10-27 22:46:52 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\raju\4pm corejava150\Opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+2025-10-27 22:48:21 INFO  TC001_AccountRegistrationTest:28 - ***started the execution***
+2025-10-27 22:48:31 INFO  TC002_LoginText:17 - starting test case of 2nd apploiction
